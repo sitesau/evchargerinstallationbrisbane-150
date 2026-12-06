@@ -1,0 +1,22 @@
+{
+  "wheel_id": 1105,
+  "structure": "umbrella",
+  "slug": "evchargerinstallationbrisbane-150",
+  "project": "ev-charger-installation-brisbane-f52007a41a6ae54b1a1e38bd8d73d5",
+  "parent_t1_ref": "evchargerinstallationbrisbane-007",
+  "node_role": "buffer",
+  "money_target": "evchargerinstallationbrisbane.au",
+  "primary_kw": "ev charger installation brisbane",
+  "intended_url": "http://ev-charger-installation-brisbane-f52007a41a6ae54b1a1e38bd8d73d5.s3-website-ap-southeast-2.amazonaws.com/index.html",
+  "tier": "T2",
+  "writeback_nonce": "e839f94b79a962ee",
+  "links": [
+    {
+      "target_url": "https://sitesau.github.io/ev-charger-installation-brisbane-evchargerinstallationbrisbane-007/",
+      "anchor": "the ev charger installation brisbane overview",
+      "rel": "follow",
+      "target_type": "cloud",
+      "anchor_type": "partial"
+    }
+  ]
+}
